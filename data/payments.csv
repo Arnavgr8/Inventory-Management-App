@@ -1,0 +1,1 @@
+payment_id,kind,invoice_no,party,invoice_date,amount,payment_mode,status,pending_at,completed_at,completion_remark
